@@ -34,9 +34,9 @@ Ensure you have [Node.js](https://nodejs.org/) (version 18 or above recommended)
 
 ### Installation
 
-1. **Clone the repository:**
+1. **Extract the project:**
+   Extract the provided `.zip` file to your local machine and navigate into the folder:
    ```bash
-   git clone https://github.com/your-username/Airbnb-clone.git
    cd Airbnb-clone
    ```
 

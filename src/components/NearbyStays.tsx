@@ -1,7 +1,7 @@
 "use client";
 import { useRef, useState } from "react";
 
-const BASE = "https://airbnb-clone-umber-two.vercel.app";
+const BASE = "";
 
 const STAR_SVG = (
   <svg viewBox="0 0 32 32" aria-hidden="true" role="presentation" focusable="false" style={{ display: "block", height: "100%", width: "100%", fill: "currentColor" }}>

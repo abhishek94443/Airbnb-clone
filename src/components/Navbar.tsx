@@ -11,7 +11,7 @@ export default function Navbar() {
         </a>
         <div className="_UoRuxf" role="search">
           <button className="_bgliXy" type="button">
-            <img className="_fIYYPo" src="https://airbnb-clone-umber-two.vercel.app/assets/images/ui/searchbar-house.png" alt="" aria-hidden="true" />
+            <img className="_fIYYPo" src="/assets/images/ui/searchbar-house.png" alt="" aria-hidden="true" />
             Anywhere
           </button>
           <span className="_VatURO"></span>

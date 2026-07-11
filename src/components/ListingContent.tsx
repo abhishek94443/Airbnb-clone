@@ -64,7 +64,7 @@ export default function ListingContent() {
         </div>
       </div>
       <div className="_HgbLIe">
-        <img className="_sMXirm" src="https://airbnb-clone-umber-two.vercel.app/assets/images/avatars/host.jpeg" alt="" />
+        <img className="_sMXirm" src="/assets/images/avatars/host.jpeg" alt="" />
         <div>
           <div className="_SABWhe">Hosted by Mirashya Homes</div>
           <div className="meta">2 years hosting</div>
@@ -129,12 +129,12 @@ export default function ListingContent() {
         <h2 className="_ALTsyF">Where you'll sleep</h2>
         <div className="_oTNrXm">
           <div className="_fbRSJo">
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/67c61c6f-6260-4809-9510-0360e58a345d.jpeg" alt="" />
+            <img src="/assets/images/67c61c6f-6260-4809-9510-0360e58a345d.jpeg" alt="" />
             <div className="_advEXQ">Bedroom</div>
             <div className="_oKYmRd">1 double bed</div>
           </div>
           <div className="_fbRSJo">
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/a9831aeb-f441-44f5-a38f-4cf54e3f0fcf.jpeg" alt="" />
+            <img src="/assets/images/a9831aeb-f441-44f5-a38f-4cf54e3f0fcf.jpeg" alt="" />
             <div className="_advEXQ">Living room</div>
             <div className="_oKYmRd">1 sofa</div>
           </div>

@@ -4,7 +4,7 @@ export default function ReservationCard() {
   return (
     <div className="_MpaXTl" id="bookingSticky">
       <div className="_kDefVU">
-        <img className="_WGtRPa" src="https://airbnb-clone-umber-two.vercel.app/assets/images/ui/discount.svg" alt="" aria-hidden="true" />
+        <img className="_WGtRPa" src="/assets/images/ui/discount.svg" alt="" aria-hidden="true" />
         <div className="_uXBIIR">
           Get 10% off your next stay.<br />
           <a href="#">Terms apply</a>

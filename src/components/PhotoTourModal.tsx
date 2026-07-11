@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-const BASE = "https://airbnb-clone-umber-two.vercel.app";
+const BASE = "";
 
 interface Room {
   id: string;

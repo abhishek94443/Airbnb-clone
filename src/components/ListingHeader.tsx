@@ -46,19 +46,19 @@ export default function ListingHeader() {
       <section className="_LYTWdd" id="_LYTWdd" aria-label="Photos of this place">
         <div className="_xabjMC" id="heroGrid">
           <button className="_bcKEnm" type="button" aria-label="Romantic Jacuzzi 1BHK Candolim | Mirashya UG10 image 1" onClick={() => openPhotoTour(1)}>
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/2367476f-11c4-4a14-a7c6-267be62c1d59.jpeg" alt="" decoding="async" loading="eager" />
+            <img src="/assets/images/2367476f-11c4-4a14-a7c6-267be62c1d59.jpeg" alt="" decoding="async" loading="eager" />
           </button>
           <button className="_bcKEnm" type="button" aria-label="Romantic Jacuzzi 1BHK Candolim | Mirashya UG10 image 2" onClick={() => openPhotoTour(1)}>
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/090d8b0b-b539-42c0-84f8-e1fb0cdf9a93.jpeg" alt="" decoding="async" loading="lazy" />
+            <img src="/assets/images/090d8b0b-b539-42c0-84f8-e1fb0cdf9a93.jpeg" alt="" decoding="async" loading="lazy" />
           </button>
           <button className="_bcKEnm" type="button" aria-label="Romantic Jacuzzi 1BHK Candolim | Mirashya UG10 image 3" onClick={() => openPhotoTour(1)}>
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/9be71047-fc52-438a-9270-75cb470f6752.jpeg" alt="" decoding="async" loading="lazy" />
+            <img src="/assets/images/9be71047-fc52-438a-9270-75cb470f6752.jpeg" alt="" decoding="async" loading="lazy" />
           </button>
           <button className="_bcKEnm" type="button" aria-label="Romantic Jacuzzi 1BHK Candolim | Mirashya UG10 image 4" onClick={() => openPhotoTour(3)}>
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/67c61c6f-6260-4809-9510-0360e58a345d.jpeg" alt="" decoding="async" loading="lazy" />
+            <img src="/assets/images/67c61c6f-6260-4809-9510-0360e58a345d.jpeg" alt="" decoding="async" loading="lazy" />
           </button>
           <button className="_bcKEnm" type="button" aria-label="Romantic Jacuzzi 1BHK Candolim | Mirashya UG10 image 5" onClick={() => openPhotoTour(6)}>
-            <img src="https://airbnb-clone-umber-two.vercel.app/assets/images/c904e1ab-a39d-4ef0-bdea-8c0bd16b9e3d.jpeg" alt="" decoding="async" loading="lazy" />
+            <img src="/assets/images/c904e1ab-a39d-4ef0-bdea-8c0bd16b9e3d.jpeg" alt="" decoding="async" loading="lazy" />
           </button>
         </div>
         <button className="_ocjgQL" type="button" id="showAllPhotos" onClick={() => openPhotoTour(0)}>
